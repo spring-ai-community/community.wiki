@@ -1,0 +1,28 @@
+You can apply to create a new project using the community Issue Form.  
+
+The requirements for project creation are listed below.
+
+## Project Requirements
+
+* **Working proof of concept** - A functioning implementation that demonstrates integration with Spring AI's core APIs. The code should show clear value to the Spring AI ecosystem and solve a real problem that other developers face.
+
+* **Clear project scope and description** - Projects must provide a clear, concise description of their purpose, scope, and goals. This should include what problems the project solves, who the intended users are, and how it fits within the Spring AI ecosystem. This helps prevent scope creep and ensures alignment with Spring AI's mission.
+
+* **Identify development team** - Projects must have at least one committed developer.
+
+* **Basic documentation in English** - Documentation must clearly explain what the project does, how to get started, and basic usage examples. While it doesn't need to be exhaustive at this stage, it should be sufficient for other developers to understand and begin using the project. All documentation must be in English to ensure accessibility to the global Spring community.
+
+* **Unit and Integration tests** - The project must include a basic suite of integration tests that demonstrate proper functionality and integration with Spring AI. These tests should verify the core features and integration points, ensuring reliability and making it easier to identify breaking changes.
+
+* **Agreement to project guidelines** - Maintainers must agree to follow the Spring AI code of conduct. This ensures alignment with Spring AI's values and practices while fostering a collaborative community environment.
+
+* **Apache 2 license** - This is for maximum license compatibility with the Spring ecosystem.
+
+* **Public repository with open development** - All development must occur in a public repository with transparent processes for contributions and issue tracking. This can all occur on GitHub. This ensures community visibility and encourages collaboration while building trust in the project's development process.
+
+* **Clear contribution guidelines** - The project should define contribution guidelines. Can use existing contribution guidelines such as https://github.com/spring-projects/spring-framework/blob/main/CONTRIBUTING.md as a basis. The guidelines need to be clear and welcoming to new contributors.
+
+* **Versioning Requirements**
+   * Follow semantic versioning (MAJOR.MINOR.PATCH)
+   * Non stable: 0.x versions
+   * Stable: 1.x or higher
