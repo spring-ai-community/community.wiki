@@ -1,6 +1,6 @@
 # Project Creation Process
 
-You can apply to create a new project using the community Issue Form in the admin repository. After submission, a GitHub issue will be automatically created where the Spring AI Community Leads will discuss your proposal with you. This discussion will help determine if your project meets the necessary requirements for inclusion.
+You can apply to create a new project using the community Issue Form in the community repository. After submission, a GitHub issue will be automatically created where the Spring AI Community Leads will discuss your proposal with you. This discussion will help determine if your project meets the necessary requirements for inclusion.
 
 The requirements for project creation are listed below.
 
