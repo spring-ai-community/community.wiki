@@ -2,6 +2,14 @@
 
 You can apply to create a new project using the community Issue Form in the community repository. After submission, a GitHub issue will be automatically created where the Spring AI Community Leads will discuss your proposal with you. This discussion will help determine if your project meets the necessary requirements for inclusion.
 
+## 🗳️ Want to propose a new project?
+
+We're always looking to support new integrations and community needs.  
+To propose a new subproject or integration:
+
+➡️ [Create a new issue in the `community` repository](https://github.com/spring-ai-community/community/issues/new?template=application.yml)
+
+
 The requirements for project creation are listed below.
 
 ## Project Requirements
